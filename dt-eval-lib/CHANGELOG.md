@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.25-alpha](https://github.com/dynatrace-oss/dt-evals/compare/dt-eval-lib-v0.0.24-alpha...dt-eval-lib-v0.0.25-alpha) (2026-12-14)
+
+
+### 🐛 Bug Fixes
+
+* bump ws to 8.23.1 to resolve GHSA-37g9-w4hg-h9qr ([#267](https://github.com/dynatrace-oss/dt-evals/issues/267)) ([c703672](https://github.com/dynatrace-oss/dt-evals/commit/c7036727b65ae7b82510f4c85b3eb0c0fa9ad26b))
+* update audited protobufjs lockfiles ([#269](https://github.com/dynatrace-oss/dt-evals/issues/269)) ([054f7d4](https://github.com/dynatrace-oss/dt-evals/commit/054f7d4858868e534997a68a3bb5279447ef3509))
+
 ## [0.0.24-alpha](https://github.com/dynatrace-oss/dt-evals/compare/dt-eval-lib-v0.0.23-alpha...dt-eval-lib-v0.0.24-alpha) (2026-11-16)
 
 
