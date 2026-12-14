@@ -1,6 +1,6 @@
 {
   "name": "@dynatrace-oss/dt-evals",
-  "version": "0.3.7-alpha",
+  "version": "0.3.8-alpha",
   "description": "Evaluation CLI for AI Observability on Dynatrace",
   "type": "module",
   "bin": {
@@ -38,7 +38,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.0",
     "@aws-sdk/client-bedrock-runtime": "^3.0.0",
-    "@dynatrace-oss/dt-eval-lib": "^0.0.19-alpha",
+    "@dynatrace-oss/dt-eval-lib": "^0.0.25-alpha",
     "@google/genai": "^1.0.0",
     "@inquirer/prompts": "^7.10.1",
     "@types/figlet": "^1.7.0",
